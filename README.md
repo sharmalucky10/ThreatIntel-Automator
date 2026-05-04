@@ -60,11 +60,6 @@ Harmless Count: 61
 - Python 3.x
 - `requests` library
 - VirusTotal API Key (free)
+--
 
-## ⚠️ Note
-
-Never share or upload your real API key to GitHub. Keep it private.
-
----
-
-Made by [YOUR NAME]
+Lucky Sharma
